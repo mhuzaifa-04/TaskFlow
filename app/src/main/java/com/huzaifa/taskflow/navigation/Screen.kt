@@ -1,18 +1,18 @@
 package com.huzaifa.taskflow.navigation
 
-sealed class Screen(val route: String) {
+sealed class Screen(val route: String, val title: String) {
 
-    object Home : Screen("home")
+    object Dashboard : Screen("dashboard", "Dashboard")
 
-    object AddTask : Screen("add_task")
+    object Tasks : Screen("tasks", "Tasks")
 
-    object EditTask : Screen("edit_task")
+    object Notes : Screen("notes", "Notes")
 
-    object Notes : Screen("notes")
+    object Statistics : Screen("statistics", "Statistics")
 
-    object Statistics : Screen("statistics")
+    object Settings : Screen("settings", "Settings")
 
-    object Settings : Screen("settings")
+    object AddTask : Screen("add_task", "Add Task")
 
-    object Completed : Screen("completed")
+    object EditTask : Screen("edit_task", "Edit Task")
 }
