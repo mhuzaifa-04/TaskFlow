@@ -1,8 +1,18 @@
 package com.huzaifa.taskflow.navigation
 
-import androidx.compose.runtime.Composable
+sealed class Screen(val route: String) {
 
-@Composable
-fun Screen() {
+    object Home : Screen("home")
 
+    object AddTask : Screen("add_task")
+
+    object EditTask : Screen("edit_task")
+
+    object Notes : Screen("notes")
+
+    object Statistics : Screen("statistics")
+
+    object Settings : Screen("settings")
+
+    object Completed : Screen("completed")
 }
