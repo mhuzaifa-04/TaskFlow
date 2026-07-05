@@ -1,4 +1,4 @@
-package com.huzaifa.taskflow.ui.screens.completed
+package com.huzaifa.taskflow.ui.screens.tasks
 
 import androidx.compose.runtime.Composable
 

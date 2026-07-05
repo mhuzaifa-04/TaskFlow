@@ -1,4 +1,4 @@
-package com.huzaifa.taskflow.ui.screens.home
+package com.huzaifa.taskflow.ui.screens.statistics
 
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable

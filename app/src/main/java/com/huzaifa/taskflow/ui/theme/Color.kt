@@ -2,21 +2,24 @@ package com.huzaifa.taskflow.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-val Primary = Color(0xFF4F46E5)
-val PrimaryLight = Color(0xFF818CF8)
+val Primary = Color(0xFF5B5FEF)
 
-val Secondary = Color(0xFF14B8A6)
+val Secondary = Color(0xFF16C79A)
 
-val Background = Color(0xFFF8FAFC)
+val Background = Color(0xFFF6F7FB)
 
 val Surface = Color(0xFFFFFFFF)
 
-val Success = Color(0xFF22C55E)
+val Card = Color(0xFFFFFFFF)
 
-val Error = Color(0xFFEF4444)
+val Success = Color(0xFF00C853)
 
-val Warning = Color(0xFFF59E0B)
+val Warning = Color(0xFFFFB300)
 
-val TextPrimary = Color(0xFF111827)
+val Error = Color(0xFFE53935)
 
-val TextSecondary = Color(0xFF6B7280)
+val TextPrimary = Color(0xFF202124)
+
+val TextSecondary = Color(0xFF70757A)
+
+val Divider = Color(0xFFE6E8EC)
