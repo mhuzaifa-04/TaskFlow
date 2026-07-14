@@ -3,9 +3,10 @@ package com.huzaifa.taskflow
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
-import com.huzaifa.taskflow.navigation.AppNavGraph
-import com.huzaifa.taskflow.ui.TaskFlowApp
+import com.huzaifa.taskflow.navigation.TaskFlowNavGraph
 import com.huzaifa.taskflow.ui.theme.TaskFlowTheme
+
+//import com.huzaifa.taskflow.ui.screens.dashboard.DashboardScreen
 
 class MainActivity : ComponentActivity() {
 
@@ -14,7 +15,8 @@ class MainActivity : ComponentActivity() {
 
         setContent {
             TaskFlowTheme {
-                TaskFlowApp()
+                TaskFlowNavGraph()
+
             }
         }
     }

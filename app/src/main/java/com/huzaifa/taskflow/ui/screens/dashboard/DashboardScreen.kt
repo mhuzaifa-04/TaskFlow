@@ -17,13 +17,20 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
-import com.huzaifa.taskflow.ui.components.GreetingCard
-import com.huzaifa.taskflow.ui.components.ProgressCard
-import com.huzaifa.taskflow.ui.components.TaskSummaryCard
+import androidx.navigation.NavController
+import com.huzaifa.taskflow.navigation.Screen
+import com.huzaifa.taskflow.ui.components.cards.GreetingCard
+import com.huzaifa.taskflow.ui.components.cards.ProgressCard
+import com.huzaifa.taskflow.ui.components.cards.QuickActionSection
+import com.huzaifa.taskflow.ui.components.cards.RecentTaskCard
+import com.huzaifa.taskflow.ui.components.cards.TaskSummaryCard
 import com.huzaifa.taskflow.viewmodels.DashboardViewModel
 
 @Composable
-fun DashboardScreen() {
+fun DashboardScreen(
+    navController: NavController
+
+) {
 
     val viewModel: DashboardViewModel = viewModel()
 
@@ -79,6 +86,44 @@ fun DashboardScreen() {
                 )
 
             }
+            Spacer(modifier = Modifier.height(24.dp))
+
+            QuickActionSection(
+
+                onAddTask = {
+                    navController.navigate(Screen.AddTask.route)
+                },
+
+                onAddNote = {
+                    navController.navigate(Screen.Notes.route)
+                }
+
+            )
+
+
+            Spacer(modifier = Modifier.height(16.dp))
+
+            RecentTaskCard(
+                title = "Complete Android Dashboard",
+                priority = "High Priority • Today",
+                completed = false
+            )
+
+            Spacer(modifier = Modifier.height(12.dp))
+
+            RecentTaskCard(
+                title = "Push Code to GitHub",
+                priority = "Completed",
+                completed = true
+            )
+
+            Spacer(modifier = Modifier.height(12.dp))
+
+            RecentTaskCard(
+                title = "Study Jetpack Compose",
+                priority = "Medium Priority • 8 PM",
+                completed = false
+            )
 
         }
 

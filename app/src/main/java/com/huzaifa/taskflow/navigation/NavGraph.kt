@@ -8,10 +8,10 @@ import com.huzaifa.taskflow.ui.screens.dashboard.DashboardScreen
 import com.huzaifa.taskflow.ui.screens.notepad.NotesScreen
 import com.huzaifa.taskflow.ui.screens.settings.SettingsScreen
 import com.huzaifa.taskflow.ui.screens.statistics.StatisticsScreen
-import com.huzaifa.taskflow.ui.screens.tasks.TasksScreen
+import com.huzaifa.taskflow.ui.screens.tasks.addTask.AddTaskScreen
 
 @Composable
-fun AppNavGraph() {
+fun TaskFlowNavGraph() {
 
     val navController = rememberNavController()
 
@@ -21,11 +21,11 @@ fun AppNavGraph() {
     ) {
 
         composable(Screen.Dashboard.route) {
-            DashboardScreen()
+            DashboardScreen(navController)
         }
 
-        composable(Screen.Tasks.route) {
-            TasksScreen()
+        composable(Screen.AddTask.route) {
+            AddTaskScreen()
         }
 
         composable(Screen.Notes.route) {
@@ -39,5 +39,6 @@ fun AppNavGraph() {
         composable(Screen.Settings.route) {
             SettingsScreen()
         }
+
     }
 }

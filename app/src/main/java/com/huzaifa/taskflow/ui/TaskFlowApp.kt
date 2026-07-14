@@ -1,9 +1,9 @@
 package com.huzaifa.taskflow.ui
 
 import androidx.compose.runtime.Composable
-import com.huzaifa.taskflow.navigation.AppNavGraph
+import com.huzaifa.taskflow.navigation.TaskFlowNavGraph
 
 @Composable
 fun TaskFlowApp() {
-    AppNavGraph()
+    TaskFlowNavGraph()
 }

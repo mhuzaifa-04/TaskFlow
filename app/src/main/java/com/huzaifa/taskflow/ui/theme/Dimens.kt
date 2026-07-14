@@ -4,17 +4,16 @@ import androidx.compose.ui.unit.dp
 
 object Dimens {
 
-    val SpaceXS = 4.dp
+    val ExtraSmall = 4.dp
 
-    val SpaceS = 8.dp
+    val Small = 8.dp
 
-    val SpaceM = 16.dp
+    val Medium = 16.dp
 
-    val SpaceL = 24.dp
+    val Large = 24.dp
 
-    val SpaceXL = 32.dp
+    val ExtraLarge = 32.dp
 
-    val CardRadius = 24.dp
+    val CardRadius = 20.dp
 
-    val ButtonRadius = 18.dp
 }

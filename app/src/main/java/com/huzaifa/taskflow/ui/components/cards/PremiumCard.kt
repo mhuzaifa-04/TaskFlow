@@ -1,4 +1,4 @@
-package com.huzaifa.taskflow.ui.components
+package com.huzaifa.taskflow.ui.components.cards
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
