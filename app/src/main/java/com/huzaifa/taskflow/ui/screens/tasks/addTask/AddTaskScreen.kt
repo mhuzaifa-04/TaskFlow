@@ -2,6 +2,7 @@ package com.huzaifa.taskflow.ui.screens.tasks.addTask
 
 
 //import androidx.compose.runtime.Composable
+
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
@@ -23,10 +24,11 @@ import com.huzaifa.taskflow.ui.components.forms.SaveTaskButton
 import com.huzaifa.taskflow.ui.components.forms.TaskDescriptionField
 import com.huzaifa.taskflow.ui.components.forms.TaskTitleField
 import com.huzaifa.taskflow.ui.components.selectors.CategorySelector
+import com.huzaifa.taskflow.ui.components.selectors.DueDatePicker
 import com.huzaifa.taskflow.ui.components.selectors.PrioritySelector
+import com.huzaifa.taskflow.ui.theme.Dimens
 import com.huzaifa.taskflow.viewmodels.TaskViewModel
 import com.huzaifa.taskflow.viewmodels.TaskViewModelFactory
-import com.huzaifa.taskflow.ui.theme.Dimens
 
 //import com.huzaifa.taskflow.viewmodels.TaskViewModelFactory
 
@@ -122,6 +124,33 @@ fun AddTaskScreen() {
 
                         AddTaskEvent
                             .CategoryChanged(it)
+
+                    )
+
+                }
+
+            )
+//
+            Spacer(
+
+                modifier = Modifier.height(
+                    Dimens.Large
+                )
+
+            )
+
+
+            DueDatePicker(
+
+                selectedDate =
+                    state.dueDate,
+
+                onDateSelected = {
+
+                    taskViewModel.onEvent(
+
+                        AddTaskEvent
+                            .DueDateChanged(it)
 
                     )
 

@@ -13,6 +13,8 @@ sealed interface AddTaskEvent {
 
     data class CategoryChanged(val category: Category) : AddTaskEvent
 
+    data class DueDateChanged(val dueDate: Long?) : AddTaskEvent
+    
     data class ReminderChanged(val enabled: Boolean) : AddTaskEvent
 
     object SaveTask : AddTaskEvent
